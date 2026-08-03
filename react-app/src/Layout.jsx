@@ -1,10 +1,14 @@
-import React from 'react'
-import Page from './Page'
-
-function Layout() {
+import { Outlet } from "react-router-dom"
+import Navbar from "./Navbar"
+const Layout = () => {
   return (
     <div>
-      <Page />
+       <Navbar />
+       <main>
+        <Outlet />
+       </main>
+       <footer>My app 2026</footer>
+      
     </div>
   )
 }
